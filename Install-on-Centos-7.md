@@ -2,7 +2,7 @@
 
 To complete this tutorial, you will need:
 
-* A newly deployed Vultr Ubuntu 18.04 server
+* A newly deployed Vultr Centos 7
 * A non-root user with `sudo` access.
 
 ## Installation
