@@ -2,7 +2,7 @@
 
 To complete this tutorial, you will need:
 
-* A newly deployed Vultr Centos 7
+* A newly deployed Vultr Centos 7 Instance.
 * A non-root user with `sudo` access.
 
 ## Installation
