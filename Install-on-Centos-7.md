@@ -254,7 +254,7 @@ Add the following lines to the file to configure the production application envi
 
 `APP_ENV` is an environment variable that specifies that the application is in production, while `APP_DEBUG` is an environment variable that specifies if the application should run in debug mode or not. You have set it to false for now.
 
-####Setting Up Database Credentials (_Required_)
+#### Setting Up Database Credentials (_Required_)
 
 In order to retrieve data from the application’s database you created earlier, you will need to set up and configure the required database credentials from within the Vultrdash application.
 
