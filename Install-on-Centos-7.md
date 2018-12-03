@@ -243,7 +243,7 @@ Save the file and exit the editor.
 
 ### Configuring the Application
 
-####Application Environment
+#### Application Environment
 
 Open the `.env` file (located in `/var/www/example.com`) using your favorite text editor (e.g. with nano: `sudo nano .env`), and follow the steps bellow:
 
@@ -265,7 +265,7 @@ In order to retrieve data from the application’s database you created earlier,
     DB_USERNAME=[YOUR_DB_USERNAME]
     DB_PASSWORD=[YOUR_DB_PASSWORD]
 
-####API Authentication (_Required_)
+#### API Authentication (_Required_)
 
 Since the application using Vultr API, you will need to enable your personal access token within your vultr account ([Members Area → Account → Settings API](https://my.vultr.com/settings/#settingsapi)).
 
@@ -273,7 +273,7 @@ Add the generated access token to the `VULTR_AUTHKEY` environment variable:
 
     VULTR_AUTHKEY=[YOUR_API_KEY]
 
-####Slack Notifications (_Optional_)
+#### Slack Notifications (_Optional_)
 
 To receive notifications on your slack channel, you will need to configure an "[Incoming Webhook](https://api.slack.com/incoming-webhooks)" integration for your slack team. this integration will provide you with a URL which you can add to the `NOTIFICATION_SLACK_WEBHOOK_URL` environment variable:
 
